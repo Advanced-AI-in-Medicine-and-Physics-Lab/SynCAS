@@ -6,7 +6,7 @@ Official implementation of the paper:
 **"Coronary artery segmentation in non-contrast cardiac CT using anatomy-informed contrastive learning and synthetic data"**
 
 | **[Paper Link](https://iopscience.iop.org/article/10.1088/1361-6560/ae387c)** |
- **[Model Weights](https://drive.google.com/drive/folders/13FleJ8FCO_gZtZ-qPzGlqJHhB-HlO_u9?usp=drive_link)** |
+ **[Model Weights](https://github.com/Advanced-AI-in-Medicine-and-Physics-Lab/SynCAS/releases/tag/v1.0.0)** |
 
 ---
 
@@ -45,7 +45,13 @@ pip install -r requirements.txt
 ##  Inference
 
 1. **Download Pretrained Weights**
-   Download both versions (with and without fine-tuning) from the [Google drive](https://drive.google.com/drive/folders/13FleJ8FCO_gZtZ-qPzGlqJHhB-HlO_u9?usp=drive_link), and place them in the `weights/` directory.
+   Download both versions (with and without fine-tuning) from the [GitHub Releases page](https://github.com/Advanced-AI-in-Medicine-and-Physics-Lab/SynCAS/releases/tag/v1.0.0), and place them in the `weights/` directory:
+
+   ```bash
+   mkdir -p weights
+   wget -P weights https://github.com/Advanced-AI-in-Medicine-and-Physics-Lab/SynCAS/releases/download/v1.0.0/checkpoint_SynCAS_w_finetune.pth
+   wget -P weights https://github.com/Advanced-AI-in-Medicine-and-Physics-Lab/SynCAS/releases/download/v1.0.0/checkpoint_SynCAS_wo_finetune.pth
+   ```
 
 2. **Prepare Your Data**
    Ensure your NCCT scan is in `.nii.gz` format.
